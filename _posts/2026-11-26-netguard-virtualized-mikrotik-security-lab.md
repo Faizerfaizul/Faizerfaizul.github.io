@@ -48,7 +48,3 @@ By comparing the pre- and post-firewall states, I was able to prove the effectiv
 
 **Key Lesson Learned:** Segmentation without firewall rules provides zero protection. A flat network allows any compromised endpoint to pivot to critical servers. Detection (IDS) is the perfect complement to prevention (Firewalls).
 
-## 📥 Read the Full Documentation
-This post is a summary of a 70+ page technical report that includes detailed Wireshark captures, firewall configurations, and terminal screenshots. 
-
-👉 **[Click here to download the full NETGUARD Project Documentation (PDF)](/assets/netguard-project.pdf)**
